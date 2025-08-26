@@ -1,0 +1,11 @@
+C:\Users\delan\Desktop\Yashma-Ransomware-main\Yashma Ransomware\bin\Release\Yashma ransomware builder v1.2.exe.config
+C:\Users\delan\Desktop\Yashma-Ransomware-main\Yashma Ransomware\bin\Release\Yashma ransomware builder v1.2.exe
+C:\Users\delan\Desktop\Yashma-Ransomware-main\Yashma Ransomware\obj\Release\Yashma Ransomware.csproj.AssemblyReference.cache
+C:\Users\delan\Desktop\Yashma-Ransomware-main\Yashma Ransomware\obj\Release\Ryuk.Net.advancedSettingForm.resources
+C:\Users\delan\Desktop\Yashma-Ransomware-main\Yashma Ransomware\obj\Release\CustomWindowsForm.BlackForm.resources
+C:\Users\delan\Desktop\Yashma-Ransomware-main\Yashma Ransomware\obj\Release\Ryuk.Net.extensions.resources
+C:\Users\delan\Desktop\Yashma-Ransomware-main\Yashma Ransomware\obj\Release\CustomWindowsForm.Form2.resources
+C:\Users\delan\Desktop\Yashma-Ransomware-main\Yashma Ransomware\obj\Release\Yashma_Ransomware.Properties.Resources.resources
+C:\Users\delan\Desktop\Yashma-Ransomware-main\Yashma Ransomware\obj\Release\Yashma Ransomware.csproj.GenerateResource.cache
+C:\Users\delan\Desktop\Yashma-Ransomware-main\Yashma Ransomware\obj\Release\Yashma Ransomware.csproj.CoreCompileInputs.cache
+C:\Users\delan\Desktop\Yashma-Ransomware-main\Yashma Ransomware\obj\Release\Yashma ransomware builder v1.2.exe
